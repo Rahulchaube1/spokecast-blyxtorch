@@ -4,6 +4,9 @@ SpokeCast is a bike-share demand planner **written in Blyx with BlyxTorch**. The
 
 For a clear workday in June at 24 °C, the planner estimates **6,962 daily trips**, including **774 between 17:00 and 18:00**. Change the month, day type, weather or temperature to explore another scenario. All times are local to Washington, D.C.
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for spokecast-blyxtorch](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/spokecast-blyxtorch.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#spokecast-blyxtorch)
+
 ## Run the Blyx program
 
 Install Blyx 0.2.1, Rust and a host C linker. On Linux or macOS, use GNU Make from the repository root. The fitted model is included. [Blyx compiler downloads](https://www.blyx-lang.space/download) · [Rust installation](https://www.rust-lang.org/tools/install)
